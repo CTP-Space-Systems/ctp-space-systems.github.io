@@ -10,7 +10,8 @@
         { name: 'CTP Music Portal', img: '/assets/sites/ctp-music-org-avatar.jpg', url: 'https://ctp-music.github.io/' },
         { name: 'CTP-PSY', img: '/assets/sites/ctp-psy-org-avatar.jpg', url: 'https://ctp-psy.github.io/' },
         { name: 'CTPETEAMS', img: '/assets/sites/ctpeteams-logo-400.jpg', url: 'https://ctpeteams.github.io/' },
-        { name: 'CTPIDM', img: '/assets/sites/ctpidm-org-avatar.jpg', url: 'https://ctpidm.github.io/' }
+        { name: 'CTPIDM', img: '/assets/sites/ctpidm-org-avatar.jpg', url: 'https://ctpidm.github.io/' },
+        { name: 'CTP The Great Pyramid Project', img: '/assets/sites/ctptgp-org-avatar.jpg', url: 'https://ctp-tgp.github.io/' }
       ];
       var link = document.getElementById('ctpsites-link');
       var img = document.getElementById('ctpsites-img');
