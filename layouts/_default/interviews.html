@@ -1,0 +1,20 @@
+{{ define "main" }}
+<div class="layout">
+{{ partial "sidebar-left.html" . }}
+      <main class="col col-center">
+        <section class="module" aria-label="Interviews">
+          <div class="module-title">Interviews</div>
+          <div class="module-body">
+            <article class="news-item">
+              <div class="date">Podcast · Golden Dome</div>
+              <h3>Golden Dome 101 — with Patrick Neville</h3>
+              <p>CTP Space Systems joins host Patrick Neville on Golden Dome 101: the Tesla → Drazen → Resofactor lineage, the CTPSci sciences behind CTP Gravitic Propulsion™, and why interstellar travel is a 10–15 year program, not a distant dream.</p>
+            </article>
+            <p style="margin-top:10px;">Interview and podcast enquiries: <a href="mailto:media@ctp-energy.com">media@ctp-energy.com</a></p>
+            <p style="margin-top:14px"><a href="/">Space Systems home &rarr;</a></p>
+          </div>
+        </section>
+      </main>
+{{ partial "sidebar-right.html" . }}
+</div>
+{{ end }}
