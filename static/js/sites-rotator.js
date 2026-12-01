@@ -19,8 +19,6 @@
       if(!link || !img || sites.length < 2) return;
       var idx = 0;
       var timer = null;
-      var reduceMotion = false;
-      try{ reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
       function show(i){
         idx = i;
         img.src = sites[i].img;
@@ -36,7 +34,6 @@
       function stop(){ if(timer){ clearInterval(timer); timer = null; } }
       function start(){
         stop();
-        if(reduceMotion) return;
         timer = setInterval(randomNext, 5000);
       }
       document.addEventListener('visibilitychange', function(){ if(document.hidden){ stop(); } else { start(); } });
