@@ -6,6 +6,19 @@
 <link rel="icon" href="{{ "assets/ctpverse/logo.jpg" | relURL }}" />
 <title>{{ if .IsHome }}CTP Space Systems{{ else if .Params.corporate }}{{ .Title }}{{ else }}{{ .Title }} — CTP Space Systems{{ end }}</title>
 <meta name="description" content="CTP Space Systems™ — CTP Gravitic Propulsion™ spacecraft — interstellar travel within the next 10–15 years. CTP Gravitic Propulsion™ spacecraft based on Conscious Translational Physics." />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="CTP Space Systems" />
+<meta property="og:title" content="{{ if .IsHome }}CTP Space Systems{{ else if .Params.corporate }}{{ .Title }}{{ else }}{{ .Title }} — CTP Space Systems{{ end }}" />
+<meta property="og:description" content="CTP Space Systems™ — CTP Gravitic Propulsion™ spacecraft — interstellar travel within the next 10–15 years. CTP Gravitic Propulsion™ spacecraft based on Conscious Translational Physics." />
+<meta property="og:url" content="{{ .Permalink }}" />
+<meta property="og:image" content="{{ "assets/hero/vessel-saucer.jpg" | absURL }}" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="1200" />
+<meta property="og:image:alt" content="CTP Scout/Recon — smooth lenticular silver disc craft" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="{{ if .IsHome }}CTP Space Systems{{ else if .Params.corporate }}{{ .Title }}{{ else }}{{ .Title }} — CTP Space Systems{{ end }}" />
+<meta name="twitter:description" content="CTP Space Systems™ — CTP Gravitic Propulsion™ spacecraft — interstellar travel within the next 10–15 years." />
+<meta name="twitter:image" content="{{ "assets/hero/vessel-saucer.jpg" | absURL }}" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
