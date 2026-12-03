@@ -1,0 +1,23 @@
+{{ define "main" }}
+<div class="layout">
+{{ partial "sidebar-left.html" . }}
+<main class="col col-center">
+  <section class="module" aria-label="UFO UAP tranche">
+    <div class="module-title">UFO UAP tranche</div>
+    <div class="module-body">
+      <h2>PURSUE declassification tranches</h2>
+      {{ .Content }}
+      {{ range .Pages.ByDate.Reverse }}
+      <article class="article-card">
+        <div class="a-meta">{{ .Date.Format "January 2, 2006" }}</div>
+        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        {{ with .Params.description }}<p>{{ . }}</p>{{ end }}
+        <a class="a-more" href="{{ .RelPermalink }}">Read the tranche</a>
+      </article>
+      {{ end }}
+    </div>
+  </section>
+</main>
+{{ partial "sidebar-right.html" . }}
+</div>
+{{ end }}
