@@ -71,6 +71,21 @@
     return arr;
   }
 
+  /* Mobile delivery: the first image loads live; the rest carry no src
+     (data-src only) and are loaded just before they are shown. Each image
+     sits in a <picture> with a (max-width: 800px) <source> to the -800
+     file, so a phone never fetches the 1920w file. */
+  function src800(src) { return src.replace(/(\.[a-z0-9]+)$/i, '-800$1'); }
+  function loadUfo(img) {
+    if (!img || img.getAttribute('src')) return;
+    var pic = img.parentNode;
+    if (pic) {
+      var srcEl = pic.querySelector('source');
+      if (srcEl && srcEl.dataset.srcset) srcEl.srcset = srcEl.dataset.srcset;
+    }
+    if (img.dataset.src) img.src = img.dataset.src;
+  }
+
   function buildRotator(poolKey) {
     var pool = shuffle(POOLS[poolKey].slice());
     var box = document.createElement('div');
@@ -78,12 +93,23 @@
     box.setAttribute('role', 'img');
     box.setAttribute('aria-label', 'UFO sighting photographs');
     pool.forEach(function (item, i) {
+      var pic = document.createElement('picture');
+      var srcEl = document.createElement('source');
+      srcEl.setAttribute('media', '(max-width: 800px)');
       var img = document.createElement('img');
-      img.src = item.src;
       img.alt = item.cap;
       img.loading = 'lazy';
-      if (i === 0) img.className = 'is-active';
-      box.appendChild(img);
+      if (i === 0) {
+        srcEl.srcset = src800(item.src);
+        img.src = item.src;
+        img.className = 'is-active';
+      } else {
+        srcEl.setAttribute('data-srcset', src800(item.src));
+        img.setAttribute('data-src', item.src);
+      }
+      pic.appendChild(srcEl);
+      pic.appendChild(img);
+      box.appendChild(pic);
     });
     return box;
   }
@@ -112,6 +138,7 @@
         }
       }
       var next = order[pos];
+      loadUfo(imgs[next]);
       imgs[current].classList.remove('is-active');
       imgs[next].classList.add('is-active');
       current = next;

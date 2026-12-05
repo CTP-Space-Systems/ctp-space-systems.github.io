@@ -17,9 +17,22 @@
   function shuffle(arr) { for (var i = arr.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = arr[i]; arr[i] = arr[j]; arr[j] = t; } return arr; }
   var order = [slides[0]].concat(shuffle(slides.slice(1)));
   function applyLink(s) { if (s.link) { link.setAttribute("href", s.link); link.style.cursor = "pointer"; } else { link.removeAttribute("href"); link.style.cursor = "default"; } }
-  function preload(src) { var im = new Image(); im.src = src; }
-  function show(i) { var s = order[i]; nxt.src = s.src; nxt.alt = s.alt; nxt.classList.add("on"); cur.classList.remove("on"); applyLink(s); var t = cur; cur = nxt; nxt = t; preload(order[(i + 1) % order.length].src); }
-  a.src = order[0].src; a.alt = order[0].alt; a.classList.add("on"); applyLink(order[0]); preload(order[1].src);
+  /* Mobile delivery: each hero <img> sits in a <picture> with a
+     (max-width: 800px) <source> to the -800 file, so a phone never fetches
+     the 1920w file however high its DPR. The rotator swaps src through JS,
+     so keep the <source> in step, and preload the file the device will
+     actually use (the -800 on phones). */
+  function isMobile() { try { return window.matchMedia("(max-width: 800px)").matches; } catch (e) { return false; } }
+  function src800(src) { return src.replace(/(\.[a-z0-9]+)$/i, "-800$1"); }
+  function setSlide(img, s) {
+    var pic = img.parentNode;
+    var srcEl = pic ? pic.querySelector("source") : null;
+    if (srcEl) srcEl.srcset = src800(s.src);
+    img.src = s.src; img.alt = s.alt;
+  }
+  function preload(src) { var im = new Image(); im.src = isMobile() ? src800(src) : src; }
+  function show(i) { var s = order[i]; setSlide(nxt, s); nxt.classList.add("on"); cur.classList.remove("on"); applyLink(s); var t = cur; cur = nxt; nxt = t; preload(order[(i + 1) % order.length].src); }
+  setSlide(a, order[0]); a.classList.add("on"); applyLink(order[0]); preload(order[1].src);
   if (reduce) return;
   var timer = null;
   function next() { var n = idx; while (n === idx && order.length > 1) { n = Math.floor(Math.random() * order.length); } idx = n; show(idx); }
