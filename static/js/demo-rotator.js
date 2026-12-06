@@ -1,6 +1,7 @@
 /* Demonstration of CTP Technologies rotator (Investors page).
    Dated live-capture craft photographs only — the whole collection,
-   14 slides. No caption bar: place and date are burned into the
+   13 slides. (One slide removed Dec 6 — Resofactor's call; the file
+   stays on disk and in the main-site hero.) No caption bar: place and date are burned into the
    images themselves; the place/date text survives only as per-slide
    alt text (accessibility). No AI-generated art, no pitch materials,
    no other hero images.
@@ -25,7 +26,6 @@
   var slides = [
     { src: '/assets/hero/fyffe-alabama-1976.jpg', cap: 'Fyffe, Alabama, USA — 1976' },
     { src: '/assets/hero/santa-monica-california-1990.jpg', cap: 'Santa Monica, California, USA — 1990' },
-    { src: '/assets/hero/canaima-venezuela-1990.jpg', cap: 'Canaima, Venezuela — 1990' },
     { src: '/assets/hero/denver-colorado-1991.jpg', cap: 'Denver, Colorado, USA — 1991' },
     { src: '/assets/hero/espirito-santo-brazil-1991.jpg', cap: 'Espírito Santo, Brazil — May 29, 1991' },
     { src: '/assets/hero/tepoztlan-mexico-1992.jpg', cap: 'Tepoztlán, Mexico — June 7, 1992' },
