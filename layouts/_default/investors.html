@@ -9,7 +9,8 @@
               <div class="demo-rotator" id="demo-rotator">
                 <picture><source media="(max-width: 800px)" srcset="/assets/hero/fyffe-alabama-1976-800.jpg" /><img id="demo-img-a" class="hero-slide on" src="/assets/hero/fyffe-alabama-1976.jpg" srcset="/assets/hero/fyffe-alabama-1976-800.jpg 800w, /assets/hero/fyffe-alabama-1976.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="Live-capture craft photograph — Fyffe, Alabama, USA — 1976" /></picture>
                 <picture><source media="(max-width: 800px)" srcset="/assets/hero/fyffe-alabama-1976-800.jpg" /><img id="demo-img-b" class="hero-slide" src="/assets/hero/fyffe-alabama-1976.jpg" srcset="/assets/hero/fyffe-alabama-1976-800.jpg 800w, /assets/hero/fyffe-alabama-1976.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="" aria-hidden="true" /></picture>
-                <div class="demo-caption" id="demo-caption">Fyffe, Alabama, USA — 1976</div>
+                <button type="button" class="demo-arrow demo-prev" id="demo-prev" aria-label="Previous photograph">&#8249;</button>
+                <button type="button" class="demo-arrow demo-next" id="demo-next" aria-label="Next photograph">&#8250;</button>
               </div>
             </figure>
           </div>
@@ -18,8 +19,11 @@
           .demo-rotator { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid var(--border-soft); background: #000; }
           .demo-rotator .hero-slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center center; display: block; border: 0; opacity: 0; transition: opacity 1.5s ease; }
           .demo-rotator .hero-slide.on { opacity: 1; }
-          .demo-caption { position: absolute; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.65); color: #fff; padding: 10px 14px; font-size: 15px; text-align: left; z-index: 2; }
-          @media (max-width: 800px) { .demo-caption { font-size: 13px; padding: 8px 10px; } }
+          .demo-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 44px; height: 64px; border: 0; border-radius: 4px; background: rgba(0,0,0,0.45); color: #fff; font-size: 34px; line-height: 1; text-align: center; cursor: pointer; padding: 0 0 4px; }
+          .demo-arrow:hover, .demo-arrow:focus-visible { background: rgba(0,0,0,0.7); outline: 2px solid #fff; }
+          .demo-prev { left: 10px; }
+          .demo-next { right: 10px; }
+          @media (max-width: 800px) { .demo-arrow { width: 38px; height: 54px; font-size: 30px; } .demo-prev { left: 6px; } .demo-next { right: 6px; } }
         </style>
         <section class="module" aria-label="Investors">
           <div class="module-title">Investors</div>

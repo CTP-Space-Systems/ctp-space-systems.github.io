@@ -1,20 +1,26 @@
 /* Demonstration of CTP Technologies rotator (Investors page).
-   Dated live-capture craft photographs only, in chronological order —
-   the whole collection, 14 slides, each captioned with place and date.
-   No AI-generated art, no pitch materials, no other hero images.
-   Crossfade, first slide shown immediately, then one step every 6 s;
-   1.5 s dissolve. Pauses when the tab is hidden; first slide only when
-   prefers-reduced-motion. Mobile delivery mirrors the homepage hero:
-   each <img> sits in a <picture> with a (max-width: 800px) <source> to
-   the -800 file, so a phone never fetches the 1920w file. */
+   Dated live-capture craft photographs only — the whole collection,
+   14 slides. No caption bar: place and date are burned into the
+   images themselves; the place/date text survives only as per-slide
+   alt text (accessibility). No AI-generated art, no pitch materials,
+   no other hero images.
+   Playback order is shuffled on each page load (Fisher-Yates over the
+   chronological source list). Crossfade, first slide shown
+   immediately, then one step every 6 s; 1.5 s dissolve. Prev/next
+   arrows reset the 6 s timer. Pauses when the tab is hidden; first
+   slide only when prefers-reduced-motion. Mobile delivery mirrors
+   the homepage hero: each <img> sits in a <picture> with a
+   (max-width: 800px) <source> to the -800 file, so a phone never
+   fetches the 1920w file. */
 (function () {
   'use strict';
   var rotator = document.getElementById('demo-rotator');
   if (!rotator) return;
   var a = document.getElementById('demo-img-a');
   var b = document.getElementById('demo-img-b');
-  var caption = document.getElementById('demo-caption');
-  if (!a || !b || !caption) return;
+  var prevBtn = document.getElementById('demo-prev');
+  var nextBtn = document.getElementById('demo-next');
+  if (!a || !b) return;
 
   var slides = [
     { src: '/assets/hero/fyffe-alabama-1976.jpg', cap: 'Fyffe, Alabama, USA — 1976' },
@@ -33,6 +39,14 @@
     { src: '/assets/hero/milan-italy-2005.jpg', cap: 'Milan, Italy — May 8, 2005' }
   ];
 
+  /* Shuffle the playback order on each load; the list above stays
+     chronological as the source. */
+  var order = slides.slice();
+  for (var i = order.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1));
+    var tmp = order[i]; order[i] = order[j]; order[j] = tmp;
+  }
+
   var cur = a, nxt = b, idx = 0;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -48,25 +62,28 @@
   }
   function preload(src) { var im = new Image(); im.src = isMobile() ? src800(src) : src; }
   function show(i) {
-    var s = slides[i];
+    var s = order[i];
     setSlide(nxt, s);
-    caption.textContent = s.cap;
     nxt.classList.add('on');
     cur.classList.remove('on');
     var t = cur; cur = nxt; nxt = t;
-    preload(slides[(i + 1) % slides.length].src);
+    preload(order[(i + 1) % order.length].src);
   }
 
-  setSlide(a, slides[0]);
-  caption.textContent = slides[0].cap;
+  setSlide(a, order[0]);
   a.classList.add('on');
-  preload(slides[1].src);
+  preload(order[1].src);
   if (reduce) return;
 
   var timer = null;
-  function next() { idx = (idx + 1) % slides.length; show(idx); }
+  function goTo(i) { idx = (i + order.length) % order.length; show(idx); }
+  function next() { goTo(idx + 1); }
+  function prev() { goTo(idx - 1); }
   function start() { if (!timer) timer = setInterval(next, 6000); }
   function stop() { if (timer) { clearInterval(timer); timer = null; } }
+  function resetTimer() { stop(); start(); }
+  if (prevBtn) prevBtn.addEventListener('click', function () { prev(); resetTimer(); });
+  if (nextBtn) nextBtn.addEventListener('click', function () { next(); resetTimer(); });
   document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else start(); });
   start();
 })();
