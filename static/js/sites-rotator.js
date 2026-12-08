@@ -43,5 +43,16 @@
         timer = setInterval(randomNext, 5000);
       }
       document.addEventListener('visibilitychange', function(){ if(document.hidden){ stop(); } else { start(); } });
-      start();
+      /* Mobile delivery: the module sits in the left sidebar, below the
+         fold on phones — do not start the 5 s swap cycle (one fresh
+         image per tick) until the module scrolls near the viewport. */
+      var rotBlock = (link.closest ? link.closest('section') : null) || link;
+      if(rotBlock && window.IntersectionObserver){
+        var rotObserver = new IntersectionObserver(function(entries){
+          if(entries[0] && entries[0].isIntersecting){ rotObserver.disconnect(); start(); }
+        }, { rootMargin: "400px" });
+        rotObserver.observe(rotBlock);
+      } else {
+        start();
+      }
     })();
