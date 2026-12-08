@@ -296,8 +296,9 @@ body.corp .site-footer a { color: var(--text-2); }
   body.corp .duo { grid-template-columns: 1fr; }
   body.corp .news-grid { grid-template-columns: 1fr; }
   body.corp .site-header { flex-direction: column; }
-  body.corp .main-nav { justify-content: flex-start; padding-top: 0; }
-  body.corp .header-controls { justify-content: flex-start; padding-top: 0; }
+  body.corp .brand-name { white-space: normal; }
+  body.corp .main-nav { justify-content: flex-start; padding-top: 0; flex-wrap: wrap; }
+  body.corp .header-controls { justify-content: flex-start; padding-top: 0; width: 100%; }
   body.corp .vessel-body { flex-direction: column; }
   body.corp .vessel-img { width: 100%; }
 }
