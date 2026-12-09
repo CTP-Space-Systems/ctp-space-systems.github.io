@@ -30,7 +30,13 @@
     var pic = img.parentNode;
     var srcEl = pic ? pic.querySelector("source") : null;
     if (srcEl) srcEl.srcset = src800(s.src);
-    img.src = s.src; img.alt = s.alt;
+    img.src = s.src;
+    /* The <img> also carries its own srcset (800w/1920w). On desktop the
+       <source> media does not match, so the browser picks from the img's
+       srcset, not from src — changing src alone leaves the old image
+       showing. Keep the img's srcset in step with the new slide. */
+    img.srcset = src800(s.src) + " 800w, " + s.src + " 1920w";
+    img.alt = s.alt;
   }
   function preload(src) { var im = new Image(); im.src = isMobile() ? src800(src) : src; }
   function show(i) { var s = order[i]; setSlide(nxt, s); nxt.classList.add("on"); cur.classList.remove("on"); applyLink(s); var t = cur; cur = nxt; nxt = t; preload(order[(i + 1) % order.length].src); }
