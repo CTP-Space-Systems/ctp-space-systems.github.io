@@ -15,6 +15,7 @@
   var a = document.getElementById("hero-img-a");
   var b = document.getElementById("hero-img-b");
   var cur = a, nxt = b, idx = 0;
+  var hist = []; /* indices shown before the current one, for the prev arrow */
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   function shuffle(arr) { for (var i = arr.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = arr[i]; arr[i] = arr[j]; arr[j] = t; } return arr; }
   var order = [slides[0]].concat(shuffle(slides.slice(1)));
@@ -45,18 +46,26 @@
     /* Reduced motion: no crossfade, but still advance — instant swap on the
        visible image so every slide is seen. */
     var rTimer = null;
-    function nextReduce() { var n = idx; while (n === idx && order.length > 1) { n = Math.floor(Math.random() * order.length); } idx = n; var s = order[idx]; setSlide(a, s); applyLink(s); preload(order[(idx + 1) % order.length].src); }
+    function nextReduce() { hist.push(idx); var n = idx; while (n === idx && order.length > 1) { n = Math.floor(Math.random() * order.length); } idx = n; var s = order[idx]; setSlide(a, s); applyLink(s); preload(order[(idx + 1) % order.length].src); }
     function startReduce() { if (!rTimer) rTimer = setInterval(nextReduce, 5000); }
     function stopReduce() { if (rTimer) { clearInterval(rTimer); rTimer = null; } }
+    function goPrevReduce() { if (hist.length) { idx = hist.pop(); var s = order[idx]; setSlide(a, s); applyLink(s); preload(order[(idx + 1) % order.length].src); } else { nextReduce(); } stopReduce(); startReduce(); }
     document.addEventListener("visibilitychange", function () { if (document.hidden) stopReduce(); else startReduce(); });
     startReduce();
+    var prevBtnR = document.getElementById("hero-prev"), nextBtnR = document.getElementById("hero-next");
+    if (prevBtnR) prevBtnR.addEventListener("click", goPrevReduce);
+    if (nextBtnR) nextBtnR.addEventListener("click", function () { stopReduce(); nextReduce(); startReduce(); });
     return;
   }
   var timer = null;
-  function next() { var n = idx; while (n === idx && order.length > 1) { n = Math.floor(Math.random() * order.length); } idx = n; show(idx); }
+  function next() { hist.push(idx); var n = idx; while (n === idx && order.length > 1) { n = Math.floor(Math.random() * order.length); } idx = n; show(idx); }
   function start() { if (!timer) timer = setInterval(next, 5000); }
   function stop() { if (timer) { clearInterval(timer); timer = null; } }
+  function goPrev() { if (hist.length) { idx = hist.pop(); show(idx); } else { next(); } stop(); start(); }
   document.addEventListener("visibilitychange", function () { if (document.hidden) stop(); else start(); });
   start();
+  var prevBtn = document.getElementById("hero-prev"), nextBtn = document.getElementById("hero-next");
+  if (prevBtn) prevBtn.addEventListener("click", goPrev);
+  if (nextBtn) nextBtn.addEventListener("click", function () { stop(); next(); start(); });
 })();
 
