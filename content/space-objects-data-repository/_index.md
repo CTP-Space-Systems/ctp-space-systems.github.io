@@ -55,3 +55,8 @@ Data is available through human-readable HTML tables and machine-readable tab-se
 - [Supporting Tables](/space-objects-data-repository/supporting-tables/)
 - [Launches & Payloads](/space-objects-data-repository/launches-payloads/)
 - [Access & Licence](/space-objects-data-repository/access/)
+
+## Replicated here — full database and report
+
+- **[GCAT Database — Search & Download](/space-objects-data-repository/database/)** — entire database replicated: 38 TSV catalogs, 553,864 rows, searchable in your browser, raw TSV + TSV.GZ downloads.
+- **[GCAT Report & Documentation](/space-objects-data-repository/report/)** — full documentation replicated, CC-BY, McDowell cited.
