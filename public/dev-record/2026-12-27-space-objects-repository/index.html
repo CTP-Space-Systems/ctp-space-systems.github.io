@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en" data-theme="midnight" data-width="nuke">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<script>(function(){try{var q=null;try{q=new URLSearchParams(window.location.search).get('width');}catch(e){}if(q==='full'||q==='nuke'){document.documentElement.setAttribute('data-width',q);return;}var w=localStorage.getItem('ctp-width');if(w==='full'||w==='nuke'){document.documentElement.setAttribute('data-width',w);}}catch(e){}})();</script>
+<script>(function(){try{var VALID=['ctp-phase-i','club-ctp-light','club-ctp-medium','club-ctp-medium-dark','club-ctp-dark','calamares','eos','eos-light','eos-medium','eos-medium-dark','eos-dark','space-cadet-light','space-cadet-medium','space-cadet-medium-dark','space-cadet-dark','founder','founder-light','founder-medium','founder-medium-dark','founder-dark','midnight-blue','midnight','ctpeteams','ctpeteams-ii','ctpenn','ctpenn-ii','tecknotronic-psy','tecknotronic-matrix','ctpix','cdomain-light','cdomain-medium','cdomain-medium-dark','cdomain-dark','cdomain-singularity','cdomain-singularity-light','cdomain-singularity-medium','cdomain-singularity-medium-dark','cdomain-singularity-dark','frey-light','frey-medium','frey-medium-dark','frey-dark','light','medium','dark','nuke-dark','matrix','amber','catppuccin','cerulean','synthwave','dracula','nord','cyberpunk','tokyonight','solarized','void-signal','plasma-field','cathode-green','deep-current','convergence','convergence-light','convergence-medium','convergence-medium-dark','convergence-dark','corporate','l-files-dark','l-files-white','l-files-ctp-light','l-files-ctp-medium','l-files-ctp-medium-dark','l-files-ctp-dark'];var t=localStorage.getItem('ctp-space-systems-theme');if(t&&VALID.indexOf(t)>-1){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+<link rel="icon" href="/assets/ctpverse/logo.jpg" />
+<title>Space Objects Data Repository layout rebuilt — CTP Space Systems</title>
+<meta name="description" content="CTP Space Systems™ — CTP Gravitic Propulsion™ spacecraft — interstellar travel within the next 10–15 years. CTP Gravitic Propulsion™ spacecraft based on Conscious Translational Physics." />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="CTP Space Systems" />
+<meta property="og:title" content="Space Objects Data Repository layout rebuilt — CTP Space Systems" />
+<meta property="og:description" content="CTP Space Systems™ — CTP Gravitic Propulsion™ spacecraft — interstellar travel within the next 10–15 years. CTP Gravitic Propulsion™ spacecraft based on Conscious Translational Physics." />
+<meta property="og:url" content="https://ctp-space-systems.github.io/dev-record/2026-12-27-space-objects-repository/" />
+<meta property="og:image" content="https://ctp-space-systems.github.io/assets/hero/vessel-saucer.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="1200" />
+<meta property="og:image:alt" content="CTP Scout/Recon — smooth lenticular silver disc craft" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Space Objects Data Repository layout rebuilt — CTP Space Systems" />
+<meta name="twitter:description" content="CTP Space Systems™ — CTP Gravitic Propulsion™ spacecraft — interstellar travel within the next 10–15 years." />
+<meta name="twitter:image" content="https://ctp-space-systems.github.io/assets/hero/vessel-saucer.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Orbitron:wght@700;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="/css/main.min.0fa8c45207043f5e972fb3458c95b7e1de063e30b6ae2b10391427fd73c72506.css" />
+
+<link rel="stylesheet" href="/css/ufo-rotator.min.4a1e44ff4a22f5fd758e35f82b8ac218c1edbc02a40f0aff2cee225c3b22f0e5.css" />
+
+
+</head>
+<body id="top">
+<div class="site-shell">
+    <header class="masthead">
+      <div class="logo-mark" role="img" aria-label="CTP">CTP</div>
+      <div class="wordmark">
+        <div class="name">CTP Space Systems<sup style="font-size:14px; letter-spacing:0;">™</sup></div>
+        <div class="tag">CTP Gravitic Propulsion™ spacecraft — interstellar travel within the next 10–15 years.</div>
+      </div>
+      <div class="head-right signin-area">
+        <a class="signin-btn" href="#">Sign in</a>
+        <a class="join-btn" href="#">Join</a>
+        <div class="signin-note">One login across the CTPVerse · <a href="https://club-ctp.github.io/" target="_blank" rel="noopener">Club CTP</a></div>
+      </div>
+    </header>
+    <nav class="topnav" aria-label="Main navigation">
+      <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/#featured-vessel">Vessels</a>
+      <a href="/#mission-status">Missions</a>
+      <a href="/press/">Press Room</a>
+      <a href="/interviews/">Interviews</a>
+      <a href="/investors/">Investors</a>
+      </div>
+      <div class="nav-controls">
+        <div class="theme-picker">
+          <label for="siteModeSelect">Site Mode</label>
+          <select id="siteModeSelect" aria-label="Site mode">
+            <option value="wide">Wide</option>
+            <option value="nuke" selected>Nuke</option>
+            <option value="corporate">Corporate</option>
+          </select>
+        </div>
+        <div class="theme-picker">
+          <label for="themeSelect">Theme</label>
+          <select id="themeSelect" aria-label="Site theme">
+            <option value="ctp-phase-i">CTP Phase I</option>
+            <option value="club-ctp-light">Club CTP Light</option>
+            <option value="club-ctp-medium">Club CTP Medium</option>
+            <option value="club-ctp-medium-dark">Club CTP Medium Dark</option>
+            <option value="club-ctp-dark">Club CTP Dark</option>
+            <option value="calamares">CTP-EOS Calamares</option>
+            <option value="eos">CTP-EOS Cynamic</option>
+            <option value="eos-light">CTP-EOS Light</option>
+            <option value="eos-medium">CTP-EOS Medium</option>
+            <option value="eos-medium-dark">CTP-EOS Medium Dark</option>
+            <option value="eos-dark">CTP-EOS Dark</option>
+            <option value="space-cadet-light">CTP Space Cadet Light</option>
+            <option value="space-cadet-medium">CTP Space Cadet Medium</option>
+            <option value="space-cadet-medium-dark">CTP Space Cadet Medium Dark</option>
+            <option value="space-cadet-dark">CTP Space Cadet Dark</option>
+            <option value="founder">CTP Founder</option>
+            <option value="founder-light">CTP Founder Light</option>
+            <option value="founder-medium">CTP Founder Medium</option>
+            <option value="founder-medium-dark">CTP Founder Medium Dark</option>
+            <option value="founder-dark">CTP Founder Dark</option>
+            <option value="midnight-blue">CTP Midnight Blue</option>
+            <option value="midnight" selected>CTP Midnight</option>
+            <option value="ctpeteams">CTPETEAMS</option>
+            <option value="ctpeteams-ii">CTPETEAMS II</option>
+            <option value="ctpenn">CTPENN</option>
+            <option value="ctpenn-ii">CTPENN II</option>
+            <option value="tecknotronic-psy">CTP Tecknotronic Psy</option>
+            <option value="tecknotronic-matrix">CTP Tecknotronic Matrix</option>
+            <option value="ctpix">CTPIX</option>
+            <option value="cdomain-light">C-domain Light</option>
+            <option value="cdomain-medium">C-domain Medium</option>
+            <option value="cdomain-medium-dark">C-domain Medium Dark</option>
+            <option value="cdomain-dark">C-domain Dark</option>
+            <option value="cdomain-singularity">CTP C-domain Singularity</option>
+            <option value="cdomain-singularity-light">CTP C-domain Singularity Light</option>
+            <option value="cdomain-singularity-medium">CTP C-domain Singularity Medium</option>
+            <option value="cdomain-singularity-medium-dark">CTP C-domain Singularity Medium Dark</option>
+            <option value="cdomain-singularity-dark">CTP C-domain Singularity Dark</option>
+            <option value="frey-light">Frey Light</option>
+            <option value="frey-medium">Frey Medium</option>
+            <option value="frey-medium-dark">Frey Medium Dark</option>
+            <option value="frey-dark">Frey Dark</option>
+            <option value="light">CTP Light</option>
+            <option value="medium">CTP Medium</option>
+            <option value="dark">CTP Dark</option>
+            <option value="nuke-dark">CTP Nuke Dark</option>
+            <option value="matrix">CTP Matrix</option>
+            <option value="amber">CTP Amber</option>
+            <option value="catppuccin">CTP Catppuccin</option>
+            <option value="cerulean">CTP Cerulean</option>
+            <option value="synthwave">CTP Synthwave</option>
+            <option value="dracula">CTP Dracula</option>
+            <option value="nord">CTP Nord</option>
+            <option value="cyberpunk">CTP Cyberpunk</option>
+            <option value="tokyonight">CTP Tokyo Night</option>
+            <option value="solarized">CTP Solarized</option>
+            <option value="void-signal">CTP Void Signal</option>
+            <option value="plasma-field">CTP Plasma Field</option>
+            <option value="cathode-green">CTP Cathode Green</option>
+            <option value="deep-current">CTP Deep Current</option>
+            <option value="convergence">CTP Convergence</option>
+            <option value="convergence-light">CTP Convergence Light</option>
+            <option value="convergence-medium">CTP Convergence Medium</option>
+            <option value="convergence-medium-dark">CTP Convergence Medium Dark</option>
+            <option value="convergence-dark">CTP Convergence Dark</option>
+            <option value="corporate">CTP Corporate</option>
+            <option value="l-files-dark">CTP L-Files News Dark</option>
+            <option value="l-files-white">CTP L-Files News Light</option>
+            <option value="l-files-ctp-light">CTP L-Files Light</option>
+            <option value="l-files-ctp-medium">CTP L-Files Medium</option>
+            <option value="l-files-ctp-medium-dark">CTP L-Files Medium Dark</option>
+            <option value="l-files-ctp-dark">CTP L-Files Dark</option>
+          </select>
+        </div>
+      </div>
+    </nav>
+
+
+<div class="layout">
+      <aside class="col col-left">
+        <section class="module" aria-label="CTP Space Systems Organization">
+          <div class="module-title">CTP Space Systems Organization</div>
+          <div class="module-body" style="line-height:0;"><a href="https://github.com/ctp-space-systems" target="_blank" rel="noopener" title="CTP Space Systems on GitHub — visit the organization page"><picture><source media="(max-width: 800px)" srcset="/assets/branding/ctp-space-systems-org-avatar-800.jpg" /><img src="/assets/branding/ctp-space-systems-org-avatar.jpg" alt="CTP Space Systems" width="200" height="200" style="display:block; width:100%; height:auto;" loading="lazy" /></picture></a></div>
+        </section>
+        <section class="module" aria-label="Main menu">
+          <div class="module-title">Main Menu</div>
+          <ul class="menu">
+            <li><a href="#top">Home</a></li>
+            <li><a href="#featured-vessel">Vessels</a></li>
+            <li><a href="#science">The Science</a></li>
+            <li><a href="https://ctp-eos.github.io/" target="_blank" rel="noopener">CTP-EOS</a></li>
+            <li><a href="#mission-status">The Facility</a></li>
+            <li><a href="/press/">Press Room</a></li>
+            <li><a href="/interviews/">Interviews</a></li>
+            <li><a href="/news/">News</a></li>
+            <li><a href="/space-objects-data-repository/">Space Objects Data Repository</a></li>
+            <li><a href="/blog/">Founder Blog</a></li>
+            <li><a href="/ufo-uap-tranche/">UFO UAP tranche</a></li>
+            <li><a href="/investors/">Investors</a></li>
+            <li><a href="#uap-investment-documents">UAP Investment Documents</a></li>
+            <li><a href="#vision">About</a></li>
+            <li><a href="mailto:info@ctp-energy.com">Contact</a></li>
+            <li><a href="/dev-record/">Dev Record</a></li>
+          </ul>
+        </section>
+
+
+        <section class="module" aria-label="Space Objects Data Repository — GCAT structure">
+          <div class="module-title">Space Objects Data Repository · GCAT</div>
+          <ul class="menu">
+            <li><a href="/space-objects-data-repository/">GCAT Overview</a></li>
+            <li><a href="/space-objects-data-repository/database/">Database — Search &amp; Download (38 catalogs)</a></li>
+            <li><a href="/space-objects-data-repository/report/">Report &amp; Documentation</a></li>
+            <li><a href="/space-objects-data-repository/report/intro/">Introduction</a></li>
+            <li><a href="/space-objects-data-repository/report/rel/">Release Notes</a></li>
+            <li><strong>I. Definitions and Conventions</strong><ul class="menu"><li><a href="/space-objects-data-repository/report/intro-vague/">Time &amp; Vague Dates</a></li><li><a href="/space-objects-data-repository/report/intro-space/">Space and Orbit</a></li><li><a href="/space-objects-data-repository/report/intro-frames/">Orbital Parameters &amp; Frames</a></li><li><a href="/space-objects-data-repository/report/intro-jcat/">JCAT Identifiers</a></li><li><a href="/space-objects-data-repository/report/intro-desig/">Launch &amp; Piece Designations</a></li><li><a href="/space-objects-data-repository/report/intro-type/">SatType Scheme</a></li><li><a href="/space-objects-data-repository/report/intro-phases/">Phases and Status</a></li><li><a href="/space-objects-data-repository/report/intro-success/">Launch Success Fractions</a></li><li><a href="/space-objects-data-repository/report/intro-orbits/">Orbit Category Values</a></li><li><a href="/space-objects-data-repository/report/intro-u/">Uncataloged (U) Launches</a></li><li><a href="/space-objects-data-repository/report/intro-analyst/">Space Force Analyst Objects</a></li><li><a href="/space-objects-data-repository/report/intro-nom/">Nomenclature Codes</a></li><li><a href="/space-objects-data-repository/report/intro-service/">Launch Service Codes</a></li><li><a href="/space-objects-data-repository/report/intro-profile/">Launch Profile Codes</a></li></ul></li>
+            <li><strong>II. Organizations Database</strong><ul class="menu"><li><a href="/space-objects-data-repository/report/orgs/">Organizations</a></li><li><a href="/data/gcat/tsv/tables/orgs.tsv">Orgs TSV</a></li></ul></li>
+            <li><strong>III. Launch Origins Database</strong><ul class="menu"><li><a href="/space-objects-data-repository/report/sites/">Launch Sites</a></li><li><a href="/data/gcat/tsv/tables/sites.tsv">Sites TSV</a></li><li><a href="/data/gcat/tsv/tables/lp.tsv">Launch Points TSV</a></li></ul></li>
+            <li><strong>IV. Launch Platforms</strong><ul class="menu"><li><a href="/space-objects-data-repository/report/platforms/">Platforms</a></li><li><a href="/data/gcat/tsv/tables/platforms.tsv">Platforms TSV</a></li></ul></li>
+            <li><strong>V. Launch Vehicles</strong><ul class="menu"><li><a href="/space-objects-data-repository/report/lvs/">Launch Vehicles</a></li></ul></li>
+            <li><strong>VI. Launch Lists</strong><ul class="menu"><li><a href="/space-objects-data-repository/report/launch/">Launch Lists</a></li><li><a href="/space-objects-data-repository/report/launch-ldes/">Launch Designations</a></li><li><a href="/space-objects-data-repository/report/launch-ldir/">Launch Directory</a></li><li><a href="/data/gcat/tsv/launch/launch.tsv">Launch TSV</a></li><li><a href="/data/gcat/tsv/derived/launchlog.tsv">Orbital Launch Log TSV</a></li></ul></li>
+            <li><strong>VII. Worlds in the Solar System</strong><ul class="menu"><li><a href="/space-objects-data-repository/report/worlds/">Worlds</a></li><li><a href="/data/gcat/tsv/worlds/worlds.tsv">Worlds TSV</a></li><li><a href="/data/gcat/tsv/worlds/spin.tsv">Spin TSV</a></li></ul></li>
+            <li><strong>VIII. Object Catalogs — Documentation</strong><ul class="menu"><li><a href="/space-objects-data-repository/report/cat/">Catalog Overview</a></li><li><a href="/space-objects-data-repository/report/cat-cats/">Catalog Descriptions</a></li><li><a href="/space-objects-data-repository/report/cat-cols/">Object Column Descriptions</a></li><li><a href="/space-objects-data-repository/report/cat-pcols/">Payload Column Descriptions</a></li><li><a href="/space-objects-data-repository/report/cat-del/">Deleted Entries</a></li><li><a href="/space-objects-data-repository/report/cat-curcols/">Current Catalog Columns</a></li><li><a href="/space-objects-data-repository/report/cat-llog/">Launch Log Columns</a></li><li><a href="/space-objects-data-repository/report/cat-geocat/">Geosync Catalog</a></li><li><a href="/space-objects-data-repository/report/cat-active/">Active Catalog</a></li><li><a href="/space-objects-data-repository/report/cat-landercols/">Lander Columns</a></li></ul></li>
+            <li><strong>Main Catalogs</strong><ul class="menu"><li><a href="/space-objects-data-repository/database/">Search all catalogs</a></li><li><a href="/data/gcat/tsv/cat/satcat.tsv">satcat — Standard TSV</a></li><li><a href="/data/gcat/tsv/cat/auxcat.tsv">auxcat — Auxiliary TSV</a></li><li><a href="/data/gcat/tsv/cat/ftocat.tsv">ftocat — Failed to Orbit TSV</a></li><li><a href="/data/gcat/tsv/cat/satcat100k.tsv">satcat100k — Extended TSV</a></li></ul></li>
+            <li><strong>Temporary Catalogs</strong><ul class="menu"><li><a href="/data/gcat/tsv/cat/tmpcat.tsv">tmpcat TSV</a></li><li><a href="/data/gcat/tsv/cat/csocat.tsv">csocat TSV</a></li><li><a href="/data/gcat/tsv/cat/satcat070k.tsv">satcat070k TSV</a></li><li><a href="/data/gcat/tsv/cat/satcat270k.tsv">satcat270k TSV</a></li><li><a href="/data/gcat/tsv/cat/satcat700M.tsv">satcat700M TSV</a></li><li><a href="/data/gcat/tsv/cat/vimcat.tsv">vimcat TSV</a></li></ul></li>
+            <li><strong>Supporting Catalogs</strong><ul class="menu"><li><a href="/data/gcat/tsv/cat/lcat.tsv">lcat TSV</a></li><li><a href="/data/gcat/tsv/cat/rcat.tsv">rcat TSV</a></li></ul></li>
+            <li><strong>Event Catalogs</strong><ul class="menu"><li><a href="/data/gcat/tsv/cat/ecat.tsv">ecat TSV</a></li><li><a href="/data/gcat/tsv/cat/deepcat.tsv">deepcat TSV</a></li><li><a href="/data/gcat/tsv/cat/deepindex.tsv">deepindex TSV</a></li><li><a href="/data/gcat/tsv/cat/hcocat.tsv">hcocat TSV</a></li><li><a href="/data/gcat/tsv/cat/lprcat.tsv">lprcat TSV</a></li><li><a href="/data/gcat/tsv/cat/landercat.tsv">landercat TSV</a></li></ul></li>
+            <li><strong>Payload Catalogs</strong><ul class="menu"><li><a href="/data/gcat/tsv/cat/psatcat.tsv">psatcat TSV</a></li><li><a href="/data/gcat/tsv/cat/pauxcat.tsv">pauxcat TSV</a></li><li><a href="/data/gcat/tsv/cat/pftocat.tsv">pftocat TSV</a></li><li><a href="/data/gcat/tsv/cat/psatcat100k.tsv">psatcat100k TSV</a></li><li><a href="/data/gcat/tsv/cat/ptmpcat.tsv">ptmpcat TSV</a></li><li><a href="/data/gcat/tsv/cat/plcat.tsv">plcat TSV</a></li><li><a href="/data/gcat/tsv/cat/prcat.tsv">prcat TSV</a></li><li><a href="/data/gcat/tsv/cat/pdeepcat.tsv">pdeepcat TSV</a></li><li><a href="/data/gcat/tsv/cat/usatcat.tsv">usatcat TSV</a></li></ul></li>
+            <li><strong>Derived Catalogs</strong><ul class="menu"><li><a href="/data/gcat/tsv/derived/currentcat.tsv">currentcat TSV</a></li><li><a href="/data/gcat/tsv/derived/launchlog.tsv">launchlog TSV</a></li><li><a href="/data/gcat/tsv/derived/geotab.tsv">geotab TSV</a></li><li><a href="/data/gcat/tsv/derived/active.tsv">active TSV</a></li></ul></li>
+            <li><a href="/space-objects-data-repository/report/intro-ack/">Acknowledgements</a></li>
+            <li><strong>PDFs</strong><ul class="menu"><li><a href="/data/gcat/pdf/cats.p1.pdf">Catalogs — Left Pages PDF</a></li><li><a href="/data/gcat/pdf/cats.p2.pdf">Catalogs — Right Pages PDF</a></li><li><a href="https://planet4589.org/space/gcat/pdf/doc.pdf">Documentation PDF (source)</a></li></ul></li>
+          </ul>
+          <div class="module-body"><small>Data: GCAT, Jonathan C. McDowell, planet4589.org/space/gcat, CC-BY 4.0.</small></div>
+        </section>
+
+        <section class="module" id="vessel-classes" aria-label="Vessel classes">
+          <div class="module-title">Vessel Classes</div>
+          <ul class="menu">
+            <li><a href="#featured-vessel">CTP Corporate Cruiser<sup>™</sup></a></li>
+            <li><a href="#featured-vessel">CTP Del-Tet<sup>™</sup></a></li>
+            <li><a href="#featured-vessel">CTP Gravitic Platform<sup>™</sup></a></li>
+            <li><a href="#featured-vessel">CTP Gravitic Pods<sup>™</sup></a></li>
+            <li><a href="#featured-vessel">CTP Gravitic Sportster<sup>™</sup></a></li>
+            <li><a href="#featured-vessel">CTP Industrial Space Platform<sup>™</sup></a></li>
+            <li><a href="#featured-vessel">CTP Runabouts<sup>™</sup></a></li>
+            <li><a href="#featured-vessel">CTP Scout/Recon<sup>™</sup></a></li>
+            <li><a href="#featured-vessel">CTP Space Cruisers<sup>™</sup></a></li>
+            <li><a href="#featured-vessel">CTP Space Yachts<sup>™</sup></a></li>
+            <li><a href="#featured-vessel">CTP Spaceliners<sup>™</sup></a></li>
+          </ul>
+        </section>
+
+        <section class="module" id="science" aria-label="The science — CTP Sci">
+          <div class="module-title">The Science · CTP Sci</div>
+          <ul class="menu">
+            <li><a href="#vision">CTP</a></li>
+            <li><a href="https://ctp-eos.github.io/" target="_blank" rel="noopener">CTP-EOS</a></li>
+            <li><a href="https://github.com/CTPIDM/ctp-is-disclosure" target="_blank" rel="noopener">CTP is Disclosure</a></li>
+            <li><a href="https://github.com/CTPIDM/ctp-is-disclosure" target="_blank" rel="noopener">CTP is Disclosure Movement (CTP-IDM)</a></li>
+            <li><a href="https://ctp-music.github.io/" target="_blank" rel="noopener">CTP Music</a></li>
+            <li><a href="https://www.linkedin.com/showcase/ctp-university/" target="_blank" rel="noopener">CTP University</a></li>
+            <li><a href="https://ctpverse.github.io/" target="_blank" rel="noopener">CTPVerse Dashboard</a></li>
+            <li><a href="https://ctpverse.github.io/" target="_blank" rel="noopener">Implications Report</a></li>
+          </ul>
+        </section>
+
+        <section class="module" aria-label="CTP Ads">
+          <div class="module-title">CTP Ads</div>
+          <div class="module-body">
+            <div class="ads-note">From the CTPVerse</div>
+            <a class="ad" href="https://ctp-eos.github.io/" target="_blank" rel="noopener">
+              <span class="ad-name">CTP-EOS</span>
+              <span class="ad-line">The disclosure Linux — the operating system gateway to the CTPVerse.</span>
+            </a>
+            <a class="ad" href="https://ctp-music.github.io/" target="_blank" rel="noopener">
+              <span class="ad-name">CTP Music Portal™</span>
+              <span class="ad-line">The community music layer of the CTPVerse, by CTP Energy.</span>
+            </a>
+            <a class="ad" href="https://ctpverse.github.io/" target="_blank" rel="noopener">
+              <span class="ad-name">CTPVerse Dashboard</span>
+              <span class="ad-line">The front door to the CTPVerse — science archive, units and rollout.</span>
+            </a>
+          </div>
+        </section>
+
+        <section class="module" aria-label="CTPVerse Sites">
+          <div class="module-title">CTPVerse Sites</div>
+          <div class="module-body" style="line-height:0;"><a class="ctpsites-link" id="ctpsites-link" style="display:block; line-height:0;" href="https://ctpverse.github.io/" target="_blank" rel="noopener" title="CTPVerse Dashboard"><img id="ctpsites-img" src="/assets/sites/ctpverse-org-avatar-mobile.jpg" alt="CTPVerse Dashboard" width="360" height="360" style="display:block; width:100%; height:auto;" loading="lazy" /></a></div>
+        </section>
+</aside>
+
+<main class="col col-center">
+  <section class="module" aria-label="Space Objects Data Repository layout rebuilt">
+    <div class="module-title">Space Objects Data Repository layout rebuilt</div>
+    <div class="module-body">
+      <p class="art-note">December 27, 2026 · Dev Record</p>
+      <ul>
+<li><strong>Repository page rebuilt.</strong> December 27, 2026, the <a href="/space-objects-data-repository/">Space Objects Data Repository</a> page was updated as a major layout change.</li>
+<li>The left repository menu is restored on that page only, with the main site navigation swapped out there. The homepage and all other pages keep their menus unchanged.</li>
+<li>All three columns are balanced to a common bottom. The centre content is capped at the side-column borders, with no void below it.</li>
+<li>Wide orbital data tables are contained inside the centre border. Mobile is checked at 390px, content first, no overflow.</li>
+</ul>
+
+      <div class="entry-footer">
+      <div class="staff-block">
+        <picture><source media="(max-width: 800px)" srcset="/assets/staff/resofactor-128.jpg" /><img src="/assets/staff/resofactor.jpg" alt="Resofactor" width="64" height="64" /></picture>
+        <div class="staff-role"><a href="https://github.com/ctp-space-systems" target="_blank" rel="noopener">CTP Space Systems</a> is an extension of the <a href="https://ctpverse.github.io/" target="_blank" rel="noopener">CTPVerse</a> corporate ecosystem.</div>
+      </div>
+      <p><em><a href="https://linktr.ee/resofactor" target="_blank" rel="noopener">Resofactor</a></em><br />Founder<br /><a href="https://github.com/ctp-space-systems" target="_blank" rel="noopener">CTP Space Systems</a> — <a href="https://ctpverse.github.io/" target="_blank" rel="noopener">CTPVerse</a></p>
+      <p>Join Muse free at <a href="https://muse.ai/join" target="_blank" rel="noopener">muse.ai/join</a>, then redeem code <strong>66FX8O</strong> in Settings within 48 hours of joining — we both get 1 billion Muse tokens. Your credits help fund CTP Space Systems.</p>
+      <a class="muse-banner" href="https://muse.ai/join" target="_blank" rel="noopener"><picture><source media="(max-width: 800px)" srcset="/assets/banners/muse-banner-234.png" /><img src="/assets/banners/muse-banner-468x60.png" alt="Muse — Use code 66FX8O" width="468" height="60" loading="lazy" /></picture></a>
+      </div>
+    </div>
+  </section>
+</main>
+      <aside class="col col-right">
+                <section class="module" id="ctp-music" aria-label="CTP Music">
+          <div class="module-title"><a href="https://ctp-music.github.io/" target="_blank" rel="noopener">CTP Music</a></div>
+          <div class="module-body">
+            <div class="mp-label">Now Playing</div>
+            <div class="mp-station-row">
+              <button type="button" class="mp-nav" id="mpPrev" aria-label="Previous station">&#8249;</button>
+              <div class="mp-channel-wrap">
+                <div class="mp-group" id="mpGroup">Chillout &amp; Lounge</div>
+                <div class="mp-channel" id="mpChannel">Abstrait</div>
+                <div class="mp-genre"><span id="mpGenreText">Chillout / Lounge</span> · <a id="mpGenreLink" href="https://laut.fm/abstrait" target="_blank" rel="noopener">laut.fm</a></div>
+              </div>
+              <button type="button" class="mp-nav" id="mpNext" aria-label="Next station">&#8250;</button>
+            </div>
+            <iframe id="mpWidget" class="mp-widget" title="CTP Music — laut.fm player" allow="autoplay"></iframe>
+            <div class="mp-fallback" id="mpFallback" hidden>
+              <div class="mp-fallback-name" id="mpFallbackName">Abstrait</div>
+              <div class="mp-fallback-text">Player unreachable — listen on laut.fm</div>
+              <a id="mpFallbackLink" href="https://laut.fm/abstrait" target="_blank" rel="noopener">Listen on laut.fm</a>
+            </div>
+            <div class="mp-status" id="mpStatus">Stream loaded — press play</div>
+            <div class="mp-source"><a id="mpSourceLink" href="https://laut.fm/abstrait" target="_blank" rel="noopener">stream.laut.fm/abstrait</a></div>
+            <p class="mp-note">Player is <a href="https://laut.fm/" target="_blank" rel="noopener">laut.fm</a>'s own — the stream plays inside their widget, not ours.</p>
+            <div class="cdom-head">C-DOMAIN FREQUENCIES</div>
+            <p class="cdom-body">Sounds of consciousness from around the internet. We&rsquo;re building our own streaming stations &mdash; artists are welcome to <a href="mailto:info@ctp-energy.com">get in touch</a> and submit their MP3s for the stream.</p>
+          </div>
+        </section>
+
+        <section class="module status" id="mission-status" aria-label="Mission status">
+          <div class="module-title">Mission Status</div>
+          <div class="module-body">
+            <table>
+              <tr><td class="k">Mission</td><td class="v">Interstellar travel within 10–15 years</td></tr>
+              <tr><td class="k">Propulsion</td><td class="v">CTP Gravitic Propulsion™</td></tr>
+              <tr><td class="k">Science</td><td class="v">Conscious Translational Physics · CTP Energy</td></tr>
+              <tr><td class="k">Sequence</td><td class="v">Capital → Research → Craft</td></tr>
+              <tr><td class="k">Now</td><td class="v">CTP-EOS — the disclosure Linux, MVP first</td></tr>
+              <tr><td class="k">Vessels</td><td class="v">11 vessel classes in the lineup</td></tr>
+              <tr><td class="k">Facility</td><td class="v">200-acre CTP facility — capital phase</td></tr>
+            </table>
+          </div>
+        </section>
+
+        <section class="module promo" id="ecosystem" aria-label="CTPVerse Dashboard">
+          <div class="module-title">CTPVerse Dashboard</div>
+          <div class="module-body">
+            <p class="big">The front door to the CTPVerse</p>
+            <p>News, science, CTP-EOS and the full theme set this portal shares.</p>
+            <a class="btn" href="https://ctpverse.github.io/" target="_blank" rel="noopener">Open the Dashboard</a>
+          </div>
+        </section>
+
+        
+
+        
+<section class="module" id="linkedin" aria-label="CTPVerse LinkedIn pages">
+          <div class="module-title">CTPVerse LinkedIn Pages</div>
+          <div class="module-body">
+            <p style="margin:0 0 10px; color:var(--muted); font-size:13px;">Every CTPVerse page on LinkedIn — company and showcase pages, grouped by division.</p>
+            <div class="li-group">
+              <h4>Core &amp; Energy</h4>
+              <a href="https://www.linkedin.com/company/ctp-energy/" target="_blank" rel="noopener">CTP Energy™</a>
+              <a href="https://www.linkedin.com/company/ctp-energy-drinks" target="_blank" rel="noopener">CTP Energy Drinks™ (CTPED)</a>
+              <a href="https://www.linkedin.com/showcase/ctp-energy-computers" target="_blank" rel="noopener">CTP Energy Computers™ (CTPEC)</a>
+            </div>
+            <div class="li-group">
+              <h4>Software &amp; Operating Systems</h4>
+              <a href="https://www.linkedin.com/showcase/ctp-eos/" target="_blank" rel="noopener">CTP-EOS™</a>
+              <a href="https://www.linkedin.com/showcase/ce-os/" target="_blank" rel="noopener">CE-OS™ (CEOS)</a>
+              <a href="https://linkedin.com/company/ctpeswg" target="_blank" rel="noopener">CTP Energy Software Group™</a>
+              <a href="https://linkedin.com/showcase/ctpeteams" target="_blank" rel="noopener">CTPETEAMS™</a>
+              <a href="http://linkedin.com/showcase/ctuxp" target="_blank" rel="noopener">CTuxP™</a>
+              <a href="https://www.linkedin.com/company/findsp" target="_blank" rel="noopener">FINDSP™</a>
+            </div>
+            <div class="li-group">
+              <h4>Education</h4>
+              <a href="https://www.linkedin.com/showcase/ctp-university/" target="_blank" rel="noopener">CTP University™ (CTPU)</a>
+              <a href="https://www.linkedin.com/company/ctpesot" target="_blank" rel="noopener">CTP Energy School of Thought™ (CTPESOT)</a>
+              <a href="https://www.linkedin.com/company/oort-order" target="_blank" rel="noopener">Ontological Order of the Resonant Triad™ (OORT)</a>
+            </div>
+            <div class="li-group">
+              <h4>Space, Research &amp; Projects</h4>
+              <a href="https://www.linkedin.com/showcase/ctp-space-systems" target="_blank" rel="noopener">CTP Space Systems™ (CTPSS)</a>
+              <a href="https://linkedin.com/showcase/ctp-seti" target="_blank" rel="noopener">CTP SETI™ (CTPSETI)</a>
+              <a href="https://www.linkedin.com/showcase/ctp-matsci" target="_blank" rel="noopener">CTP Materials Sciences™ (CTPMATSci)</a>
+              <a href="https://www.linkedin.com/showcase/ctp-tgp" target="_blank" rel="noopener">CTP: The Great Pyramid Project &amp; Campus™ (CTPTGPPC)</a>
+              <a href="https://www.linkedin.com/showcase/ctp-mesa/" target="_blank" rel="noopener">CTP Mesa™ (CTPEMESA)</a>
+            </div>
+            <div class="li-group">
+              <h4>Living, Health &amp; Community</h4>
+              <a href="https://www.linkedin.com/showcase/ctp-homes" target="_blank" rel="noopener">CTP Homes™ (CTPH)</a>
+              <a href="https://www.linkedin.com/showcase/ctp-holistic-centers/" target="_blank" rel="noopener">CTP Holistic Centers™ (CTPHC)</a>
+              <a href="https://www.linkedin.com/company/ctples" target="_blank" rel="noopener">CTP Longevity Exogenous Systems™ (CTPLES)</a>
+              <a href="https://www.linkedin.com/company/ctp-ess-ric" target="_blank" rel="noopener">CTP Energy Social Services &amp; Reintegration Centers™ (CTPSSRC)</a>
+              <a href="https://www.linkedin.com/company/ctp-eros" target="_blank" rel="noopener">CTP EROS™ (CTPEROS)</a>
+            </div>
+            <div class="li-group">
+              <h4>Media, Sport &amp; Order</h4>
+              <a href="https://linkedin.com/company/ctp-entertainment" target="_blank" rel="noopener">CTP Entertainment™ (CTPENT)</a>
+              <a href="https://www.linkedin.com/showcase/ctp-sports" target="_blank" rel="noopener">CTP Sports™ (CTPS)</a>
+            </div>
+          </div>
+        </section>
+<section class="module" id="club" aria-label="Club CTP">
+          <div class="module-title">Club CTP</div>
+          <div class="module-body">
+            <ul class="lineup" style="margin-top:0; border-top:none;">
+              <li><b>Explorer</b> <span class="role">— Free</span></li>
+              <li><b>Member · Bronze</b> <span class="role">— $5/mo</span></li>
+              <li><b>Premium · Silver</b> <span class="role">— $15/mo</span></li>
+              <li><b>Patron · Gold</b> <span class="role">— $50/mo</span></li>
+              <li><b>Founder's Circle · Platinum</b> <span class="role">— Custom</span></li>
+            </ul>
+            <p style="margin-top:10px;"><a href="https://club-ctp.github.io/" target="_blank" rel="noopener">See the tiers</a></p>
+          </div>
+        </section>
+<section class="module" id="support-ctp-paypal" aria-label="Support CTP via PayPal">
+          <div class="module-title">Support CTP — PayPal</div>
+          <a class="paypal-logo-link" href="https://www.paypal.com/donate?business=ctpenergy@gmail.com" target="_blank" rel="noopener" aria-label="Donate to CTP via PayPal"><span class="paypal-logo" aria-hidden="true"><span class="paypal-mark"><span class="pp pp-dark">P</span><span class="pp pp-light">P</span></span><span class="paypal-word"><span class="pay">Pay</span><span class="pal">Pal</span></span></span></a>
+          <p class="support-subtitle">A separate campaign — direct support via PayPal.</p>
+          <div class="module-body support-body">
+            <p>Support the work directly via PayPal.</p>
+            <p class="support-actions"><a class="btn accent" href="https://www.paypal.com/donate?business=ctpenergy@gmail.com" target="_blank" rel="noopener">Support via PayPal</a></p>
+          </div>
+        </section>
+</aside>
+
+</div>
+
+    <footer class="site-foot">
+      <span class="f-tag"><b>CTP Space Systems™</b> — CTP Gravitic Propulsion™ spacecraft — interstellar travel within the next 10–15 years.</span>
+      <span>Home: <a href="https://ctp-space-systems.github.io/">ctp-space-systems.github.io</a></span>
+      <span>Contact: <a href="mailto:info@ctp-energy.com">info@ctp-energy.com</a></span>
+      <span>Investors: <a href="mailto:investors@ctp-energy.com">investors@ctp-energy.com</a></span>
+      <span>Media: <a href="mailto:media@ctp-energy.com">media@ctp-energy.com</a></span>
+      <span class="f-right">Conscious Translational Physics · CTP Energy</span>
+    </footer>
+
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
+<script src="/js/main.js" defer></script>
+<script src="/js/ufo-rotator.js" defer></script>
+<script src="/js/hero-rotator.js" defer></script>
+<script src="/js/sites-rotator.js" defer></script>
+<script src="/js/ctp-music.js" defer></script>
+
+</body>
+</html>
