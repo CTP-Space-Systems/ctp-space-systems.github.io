@@ -102,15 +102,22 @@
       .col-left-repository .menu li a { padding: 3px 10px; min-height: 0; font-size: 12.5px; line-height: 1.35; }
       .col-left-repository .menu .menu { padding: 0 0 4px 10px; }
       .col-left-repository .menu li strong { display: block; padding: 6px 10px 2px; font-size: 12.5px; }
-      /* Repository page only: columns end together at the footer.
-         Stretch the grid row, spread each column's modules over the
-         full height, and let the centre article box fill its column
-         instead of leaving a black void under shorter content. */
+      /* Repository / orbital-data pages only: content cap, FIN-DSP style.
+         The centre column never runs below the side columns: the grid
+         row stretches so every column border ends together at the
+         footer, the centre article box fills to that same bottom
+         (no void under it), and its content keeps natural spacing
+         from the top instead of being spread down the box. Wide
+         orbital-data tables stay inside the centre border. */
+      .layout-repository .col-center .module-body { min-width: 0; }
+      .layout-repository .col-center .module-body table { display: block; max-width: 100%; overflow-x: auto; }
+      .layout-repository .col-center .module-body img,
+      .layout-repository .col-center .module-body pre { max-width: 100%; }
       @media (min-width: 1081px) {
         .layout-repository { align-items: stretch; }
-        .layout-repository .col { justify-content: space-between; }
+        .layout-repository .col > .module:last-child { flex: 1; }
         .layout-repository .col-center > .module { flex: 1; display: flex; flex-direction: column; }
-        .layout-repository .col-center .module-body { flex: 1; line-height: 1.75; display: flex; flex-direction: column; justify-content: space-between; }
+        .layout-repository .col-center .module-body { flex: 1; line-height: 1.75; }
         .layout-repository .col-center .module-body p { margin-bottom: 16px; }
         .layout-repository .col-center .module-body h2 { margin: 26px 0 12px; }
       }
