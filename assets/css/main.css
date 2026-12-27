@@ -95,6 +95,8 @@
       }
       .col { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
       .col-right { position: relative; }
+      /* Space Objects Data Repository: no left menu column */
+      .layout-no-left { grid-template-columns: minmax(0, 1fr) 302px; }
 
       /* ---------- Module boxes (Nuke style) ---------- */
       .module { background: var(--surface); border: 1px solid var(--border-soft); }
@@ -248,6 +250,7 @@
       /* ---------- Responsive ---------- */
       @media (max-width: 1080px) {
         .layout { grid-template-columns: 210px minmax(0, 1fr); }
+        .layout-no-left { grid-template-columns: minmax(0, 1fr); }
         .col-right { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); align-items: start; }
         .status { position: static; }
       }

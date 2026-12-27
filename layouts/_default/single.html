@@ -1,6 +1,7 @@
 {{ define "main" }}
-<div class="layout">
-{{ partial "sidebar-left.html" . }}
+{{ $noLeft := hasPrefix .RelPermalink "/space-objects-data-repository/" }}
+<div class="layout{{ if $noLeft }} layout-no-left{{ end }}">
+{{ if not $noLeft }}{{ partial "sidebar-left.html" . }}{{ end }}
       <main class="col col-center">
         <section class="module" aria-label="{{ .Title }}">
           <div class="module-title">{{ .Title }}</div>
