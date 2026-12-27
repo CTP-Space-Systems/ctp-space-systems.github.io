@@ -102,6 +102,18 @@
       .col-left-repository .menu li a { padding: 3px 10px; min-height: 0; font-size: 12.5px; line-height: 1.35; }
       .col-left-repository .menu .menu { padding: 0 0 4px 10px; }
       .col-left-repository .menu li strong { display: block; padding: 6px 10px 2px; font-size: 12.5px; }
+      /* Repository page only: columns end together at the footer.
+         Stretch the grid row, spread each column's modules over the
+         full height, and let the centre article box fill its column
+         instead of leaving a black void under shorter content. */
+      @media (min-width: 1081px) {
+        .layout-repository { align-items: stretch; }
+        .layout-repository .col { justify-content: space-between; }
+        .layout-repository .col-center > .module { flex: 1; display: flex; flex-direction: column; }
+        .layout-repository .col-center .module-body { flex: 1; line-height: 1.75; display: flex; flex-direction: column; justify-content: space-between; }
+        .layout-repository .col-center .module-body p { margin-bottom: 16px; }
+        .layout-repository .col-center .module-body h2 { margin: 26px 0 12px; }
+      }
 
       /* ---------- Module boxes (Nuke style) ---------- */
       .module { background: var(--surface); border: 1px solid var(--border-soft); }

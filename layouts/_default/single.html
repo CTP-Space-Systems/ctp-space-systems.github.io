@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{ $isRepo := eq .RelPermalink "/space-objects-data-repository/" }}
 {{ $noLeft := and (hasPrefix .RelPermalink "/space-objects-data-repository/") (not $isRepo) }}
-<div class="layout{{ if $noLeft }} layout-no-left{{ end }}">
+<div class="layout{{ if $noLeft }} layout-no-left{{ end }}{{ if $isRepo }} layout-repository{{ end }}">
 {{ if $isRepo }}{{ partial "sidebar-left-repository.html" . }}{{ else if not $noLeft }}{{ partial "sidebar-left.html" . }}{{ end }}
       <main class="col col-center">
         <section class="module" aria-label="{{ .Title }}">
