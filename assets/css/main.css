@@ -97,6 +97,11 @@
       .col-right { position: relative; }
       /* Space Objects Data Repository: no left menu column */
       .layout-no-left { grid-template-columns: minmax(0, 1fr) 302px; }
+      /* Repository page only: GCAT menu replaces Main Menu; compact rows balance column height */
+      .col-left-repository .menu { padding: 4px 0; }
+      .col-left-repository .menu li a { padding: 3px 10px; min-height: 0; font-size: 12.5px; line-height: 1.35; }
+      .col-left-repository .menu .menu { padding: 0 0 4px 10px; }
+      .col-left-repository .menu li strong { display: block; padding: 6px 10px 2px; font-size: 12.5px; }
 
       /* ---------- Module boxes (Nuke style) ---------- */
       .module { background: var(--surface); border: 1px solid var(--border-soft); }
