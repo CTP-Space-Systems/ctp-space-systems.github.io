@@ -279,11 +279,19 @@
         .status { position: static; }
       }
       @media (max-width: 720px) {
-        .layout { display: flex; flex-direction: column; padding: 10px 0; }
+        .layout { display: flex; flex-direction: column; padding: 10px 0; gap: 10px; }
+        .col { gap: 10px; }
         .col-center { order: 1; width: 100%; }
         .col-left { order: 2; width: 100%; }
         .col-right { order: 3; width: 100%; display: flex; flex-direction: column; align-items: stretch; }
         .col-left > .module, .col-center > .module, .col-right > .module { width: 100%; }
+        /* Mobile menus: compact rows, no huge void spacing between items */
+        .menu { padding: 4px 0; }
+        .menu li a { padding: 5px 12px; min-height: 0; font-size: 13.5px; line-height: 1.35; }
+        .menu .menu { padding: 0 0 4px 10px; }
+        .menu li strong { display: block; padding: 6px 12px 2px; font-size: 13px; line-height: 1.35; }
+        .module-title { padding: 7px 12px; }
+        .module-body { padding: 10px; }
         .masthead .wordmark .name { font-size: 24px; }
         .hero .hero-name { font-size: 21px; }
         .featured img { width: 150px; height: 150px; }
