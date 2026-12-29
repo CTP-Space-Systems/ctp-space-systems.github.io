@@ -18,7 +18,8 @@
         { name: 'CTPENN', img: '/assets/sites/ctpenn-org-avatar.jpg',mob:'/assets/sites/ctpenn-org-avatar-mobile.jpg', url: 'https://ctpenn.github.io/' },
         { name: 'Club CTP', img: '/assets/sites/club-ctp-logo.png',mob:'/assets/sites/club-ctp-logo-mobile.jpg', url: 'https://club-ctp.github.io/' },
     { name: 'CTP Energy', url: 'https://ctp-energy.github.io/', img: '/assets/sites/ctp-energy-logo.jpg',mob:'/assets/sites/ctp-energy-logo-mobile.jpg' },
-    { name: 'Follow FIN-DSP on SoundCloud', url: 'https://soundcloud.com/fin-dsp', img: '/assets/sites/follow-fin-dsp-soundcloud.jpg',mob:'/assets/sites/follow-fin-dsp-soundcloud-mobile.jpg' }
+    { name: 'Follow FIN-DSP on SoundCloud', url: 'https://soundcloud.com/fin-dsp', img: '/assets/sites/follow-fin-dsp-soundcloud.jpg',mob:'/assets/sites/follow-fin-dsp-soundcloud-mobile.jpg' },
+    {name:'Follow FIN-DSP on YouTube',href:'https://www.youtube.com/@FIN-DSP',img:'/assets/sites/follow-fin-dsp-youtube.jpg',mob:'/assets/sites/follow-fin-dsp-youtube-mobile.jpg'}
       ];
       var link = document.getElementById('ctpsites-link');
       var img = document.getElementById('ctpsites-img');
